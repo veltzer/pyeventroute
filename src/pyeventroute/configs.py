@@ -2,7 +2,6 @@
 All configurations for pyeventroute
 """
 
-
 from pytconf import Config
 
 
